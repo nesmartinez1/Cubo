@@ -44,7 +44,7 @@ Reach the finish flag. Touching a spike or moving hazard, or falling into a pit 
 ### Running the project
 1. Clone the repo:
    ```bash
-   git clone [https://github.com/nesmartinez1/Cubo]
+   git clone https://github.com/nesmartinez1/Cubo
    ```
 2. In Unity Hub, click **Add → Add project from disk** and select the cloned folder. The first open takes a few minutes while Unity rebuilds the `Library` folder.
 3. Open `Assets/Scenes/SampleScene` and press **Play**.
